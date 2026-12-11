@@ -1,1 +1,1 @@
-{"name": "おみみのメロディ探検隊", "short_name": "おみみ探検隊", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#fff5e4", "theme_color": "#fff5e4", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
+{"name":"3段楽譜探検隊","short_name":"3段楽譜","start_url":"./","display":"standalone","background_color":"#f5eddd","theme_color":"#f5eddd","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
